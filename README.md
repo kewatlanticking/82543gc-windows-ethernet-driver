@@ -1,0 +1,1 @@
+# 82543gc-windows-ethernet-driver
